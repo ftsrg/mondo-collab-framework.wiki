@@ -1,6 +1,11 @@
-# Preparations
+## Metadata
 
-## To read
+* Project owner: TODO
+* Mentors: [@istvanrath](https://github.com/istvanrath)
+
+## Preparations
+
+### To read
 
 * http://www.vogella.com/tutorials/EclipseEMFPersistence/article.html
 * http://www.vogella.com/tutorials/EclipseEMFNotification/article.html
