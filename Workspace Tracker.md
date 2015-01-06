@@ -44,6 +44,14 @@ The Workspace Tracker saves 6 insert operation. The Insert Reference types actio
 
 ![](http://s30.postimg.org/7rhffpixd/example4.png)
 
+After the previous backup Command has been completed and a new Command was created.The firs Insert Reference the controll unit insert, the second indicated the first value, when the controll unit input set 2-input. The Update attribute created, when the Cycle is changed and the Update Reference created when the input changed. Right side of the latter properties are displayed.
+Finally, carry out a few wipes operation:
+• Delete the Input 2 in turbine
+• Liquidation the reference in controll unit
+• Use Undo operation
+
+![](http://s30.postimg.org/6zergieq9/example5.png)
+
 
 
 
