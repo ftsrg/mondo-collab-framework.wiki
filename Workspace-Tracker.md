@@ -16,4 +16,4 @@
 ### Using the Workspace Tracker
 
 I use the WTSpec Ecore model, created by IK4-IKERLAN to demonstrate the operation of the Workspace Tracker. Load Ecore file and generate the model, edit and editor codes. Start a new Eclipse runtime instance and create a new project and a modell instance with root element type WT.
-![](C:\Users\Andris\Documents\egyetem\Szakdolgozat\Képek\example1.PNG)
+![(C:\Users\Andris\Documents\egyetem\Szakdolgozat\Képek\example1.PNG)]
