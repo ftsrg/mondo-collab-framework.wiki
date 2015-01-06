@@ -12,3 +12,7 @@
 * http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_events.htm
 * https://www.eclipse.org/emf/compare/
 * https://www.eclipse.org/diffmerge/
+
+### Using the Workspace Tracker
+
+I use the WTSpec Ecore model, created by IK4-IKERLAN to demonstrate the operation of the Workspace Tracker
