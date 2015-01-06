@@ -52,7 +52,7 @@ Finally, carry out a few wipes operation:
 
 ![](http://s30.postimg.org/6zergieq9/example5.png)
 
-
+Three new step has been created as a result of the operation.
 
 
 
