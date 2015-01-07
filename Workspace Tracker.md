@@ -52,7 +52,6 @@ Finally, carry out a few wipes operation:
 
 ![](http://s30.postimg.org/6zergieq9/example5.png)
 
-Three new step has been created as a result of the operation.
-
+Three new step has been created as a result of the operation: two Remowe Step, one Insert Reference and a record in the Cemetery. The elimination of the containment and delete the reference results in creation of Remove Steps,  but the cemetery was only the No. 2 ID input, becouse terminated only the content of this in the followed model. The Insert reference to result of the undo operation,  because the system is put back in the deleted reference to the 1st ID input.
 
 
