@@ -30,7 +30,7 @@ Import the following projects:
 
 ### Step 3 - Generate metamodel code
 
-Open **es.ikerlan.wt.emf.model/model/WTSpec4M40_benchmark.genmodel** in Eclipse right click on the root of the appearing tree model then select **Generate Model Code**.
+Open **es.ikerlan.wt.emf.model/model/WTSpec4M40_benchmark.genmodel** in Eclipse then right click on the root of the appearing tree model and select **Generate Model Code**.
 
 ### Step 4 - Target platform
 
