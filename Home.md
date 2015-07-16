@@ -42,7 +42,7 @@ Open org.mondo.collaboration.online.emfhandler.rest/modelspath.properties with t
 - _input_path_: the path of the folder that contains the input model files with _.wtspec4m_ extension.
 These models will be used to creat a modeling session for each model.
 - _output_path_: the path of the folder where the result models should be saved after finishing a modeling session.
-- _tmp_: the path of the folder that will be used by the framework to store temporary json files
+- _temporary_folder_path_: the path of the folder that will be used by the framework to store temporary json files
 
 ### Step 6 - Run
 
