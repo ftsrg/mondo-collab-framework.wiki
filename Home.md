@@ -61,6 +61,7 @@ Start Eclipse, setup a workspace. Install the **Vaadin ** plugin via **Help/Ecli
 Import the following projects:
 - **MondoOnlineCollaborationServer**: the manager server of the modeling sessions, storing the current state of the models and implementing the communication between the instances of the client application
 - **MondoOnlineCollaborationClient**: a Vaadin client application implementing the web-based interface session handler and modeling interface
+
 ### Step 3 - Setup Glassfish
 
 Download and extract the **Java EE 7 Full Platform** Glassfish 4.1 as a zip archive from https://glassfish.java.net/download.html
