@@ -10,7 +10,7 @@ Download and extract **Eclipse IDE for Java EE Developers** and **Eclipse Modeli
 
 ## Setting up the Model Handler application
 
-The following steps require the downloaded Eclipse Modeling Tools IDE.
+The following steps require the downloaded Eclipse Modeling Tools IDE and projects from the mondo-collab-framework repository.
 
 ### Step 1 - Start Eclipse
 
@@ -40,7 +40,7 @@ Right click on the **org.mondo.collaboration.online.emfhandler.rest** project an
 
 ## Setting up the Online Collaboration Tool
 
-The following steps require the downloaded Eclipse IDE for Java EE Developers.
+The following steps require the downloaded Eclipse IDE for Java EE Developers and projects from the mondo-collab-framework repository.
 
 ### Step 1 - Start Eclipse, install Vaadin plugin
 
