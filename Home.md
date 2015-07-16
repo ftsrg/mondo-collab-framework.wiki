@@ -12,7 +12,7 @@ Download and install the latest version of **Java Runtime Environment** and **Ja
 
 ## Download Eclipse IDEs
 
-Download and extract **Eclipse IDE for Java EE Developers** and **Eclipse Modeling Tools** from https://eclipse.org/downloads/ 
+Download and extract **Eclipse IDE for Java EE Developers** from https://eclipse.org/downloads/packages/release/Luna/SR2 and **Eclipse Modeling Tools** from https://eclipse.org/downloads/ 
 
 ## Setting up the Model Handler application
 
