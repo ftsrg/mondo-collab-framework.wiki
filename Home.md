@@ -28,11 +28,15 @@ Import the following projects:
 - **es.ikerlan.wt.emf.model**: metamodell and the generated source of the metamodell
 - **org.mondo.collaboration.online.emfhandler.rest**: the OSGi framework, implementing a REST interface that parses and provides the initial models for the sessions in JSON format
 
-### Step 3 - Target platform
+### Step 3 - Generate metamodel code
+
+Open **es.ikerlan.wt.emf.model/model/WTSpec4M40_benchmark.genmodel** in Eclipse right click on the root of the appearing tree model then select **Generate Model Code**.
+
+### Step 4 - Target platform
 
 Open **online.target** in the project root of **org.mondo.collaboration.online.emfhandler.rest** with the **Target editor** of Eclipse. (right click, Open With) and click on **Set as Target Platform** in the upper right corner of the Target Editor.
 
-### Step 4 - Setup model folders
+### Step 5 - Setup model folders
 
 Open org.mondo.collaboration.online.emfhandler.rest/modelspath.properties with text editor and set the following properties:
 - _input_path_: the path of the folder that contains the input model files with _.wtspec4m_ extension.
@@ -40,7 +44,7 @@ These models will be used to creat a modeling session for each model.
 - _output_path_: the path of the folder where the result models should be saved after finishing a modeling session.
 - _tmp_: the path of the folder that will be used by the framework to store temporary json files
 
-### Step 5 - Run
+### Step 6 - Run
 
 Right click on the **org.mondo.collaboration.online.emfhandler.rest** project and select **Run As/Run Configurations...**. In the popup window select **OSGi Framework/OnlineCollab** then click **Run**.
 
