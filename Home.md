@@ -59,7 +59,7 @@ Start Eclipse, setup a workspace. Install the **Vaadin ** plugin via **Help/Ecli
 ### Step 2 - Project imports
 
 Import the following projects:
-- **MondoOnlineCollaborationServer**: the manager server of the modeling sessions, storing the current state of the models and implementing the communication between the instances of the client application
+- **org.mondo.collaboration.online.server**: the manager server of the modeling sessions, storing the current state of the models and implementing the communication between the instances of the client application
 - **MondoOnlineCollaborationClient**: a Vaadin client application implementing the web-based interface session handler and modeling interface
 
 ### Step 3 - Setup Glassfish
@@ -76,7 +76,7 @@ Open the **Servers** view using **Window/Show View/Servers**. Right click in the
 
 ### Step 5 - Run applications
 
-Start **MondoOnlineCollaborationServer** by right clicking on the project and selecting **Run As/Run On Server** and clicking _Finish_.
+Start **org.mondo.collaboration.online.server** by right clicking on the project and selecting **Run As/Run On Server** and clicking _Finish_.
 
 Wait for the Server to start up and the application to be deployed then start **MondoOnlineCollaborationClient** the same way.
 
