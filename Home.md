@@ -35,10 +35,9 @@ Open **online.target** in the project root of **org.mondo.collaboration.online.e
 ### Step 5 - Setup model folders
 
 Open org.mondo.collaboration.online.emfhandler.rest/modelspath.properties with text editor and set the following properties:
-- _input_path_: the path of the folder that contains the input model files with _.wtspec4m_ extension.
-These models will be used to creat a modeling session for each model.
-- _output_path_: the path of the folder where the result models should be saved after finishing a modeling session.
 - _temporary_folder_path_: the path of the folder that will be used by the framework to store temporary json files
+- _repository_url_: URL of the repository that will be used to retrieve the models for the corresponding user (http://localhost/svn/testrepo/ for instance)
+- _working_copy_path_: this will be used to save the SVN working copies for each user in their own folder under the working copy path
 
 ### Step 6 - Run
 
