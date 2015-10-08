@@ -1,8 +1,4 @@
-# MONDO Collaboration Framework
-
-## Components
-
-* [Workspace tracker](Workspace-Tracker)
+# MONDO Online Collaboration Framework
 
 # Installation and setup guide
 
@@ -25,8 +21,8 @@ Start Eclipse, setup a workspace.
 ### Step 2 - Project imports
 
 Import the following projects:
-- **es.ikerlan.wt.emf.model**: metamodell and the generated source of the metamodell
-- **org.mondo.collaboration.online.emfhandler.rest**: the OSGi framework, implementing a REST interface that parses and provides the initial models for the sessions in JSON format
+- **es.ikerlan.wt.emf.model**: metamodel and the genmodel
+- **org.mondo.collaboration.online.emfhandler.rest**: the OSGi framework, implementing an SVN client to retrieve models for users from a preconfigured SVN repository REST interface that parses and provides the initial models for the sessions in JSON format
 
 ### Step 3 - Generate metamodel code
 
