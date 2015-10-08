@@ -12,7 +12,7 @@ Download and extract **Eclipse IDE for Java EE Developers** from https://eclipse
 
 ## Setting up the Model Handler application
 
-The following steps require the downloaded Eclipse Modeling Tools IDE and projects from the mondo-collab-framework repository.
+The following steps require the downloaded Eclipse Modeling Tools IDE and projects from the _mondo-collab-framework_ and _mondo-collab-internal_ repositories.
 
 ### Step 1 - Start Eclipse
 
