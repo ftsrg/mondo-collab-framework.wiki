@@ -83,9 +83,49 @@ In this section, we introduce how to set up the environment on server-side to be
 1. Now restart or reload apache service.
 	```sudo service apache2 reload``
 
-	> Set Repositories via MONDO Collaboration Scripts
+> Set Repositories via MONDO Collaboration Scripts
 	
-		
+1. Create your LENS application based on this [tutorial](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---Lens) and place it on the server.
+
+1. Copy the ```scripts folder``` of the repository to the server
+
+1. Step into that folder
+
+1. Configure ```config.properties``` file. An example setup can be found [here](https://github.com/FTSRG/mondo-collab-framework/blob/master/scripts/mondo-server-utils/svn/config.properties) 
+
+	```
+	JAVA_HOME=[points to the JAVA Home]
+	URL='http://your.ip.address'
+	SVN_PATH_OS=[this is the path to the root folder of your svn]
+	SVN_PATH_URL=[this is the root path in the url which specifies] (in case of http://localhost/svn/front, write "svn")
+	SVN_USER_OS=[this is the user associated to svn apache: #Apache2: www-data:www-data Apache: apache.apache]
+	TEMP=[this is a path to a temporary directory that can be used by the framework. Note: give it enough rights]
+	LENS_DIR=[this is the path where the lens is located]
+	LENS_SCRIPT_NAME=run.sh [you don't have to modify this]
+	LENS_SCRIPT=$LENS_DIR/$LENS_SCRIPT_NAME [you don't have to modify this]
+	MODEL_EXTENSIONS=[Name the file extension that stores the models and associated to the lens]
+	GOLD_REPO_NAME=[Name the gold repository]
+	ADMIN_USER=[Username of the administrator who has enough rights to checkout and commit from/to the gold and any front repositories ]
+	ADMIN_PWD=[Password of the administrator]
+	ACCESS_CONTROL_PLUGIN=[Plugin project the stores the access control rules (this is a helper variable that can be reused later)]
+	ACCESS_CONTROL_RULES=[Path to the MACL file in the repository]
+	ACCESS_CONTROL_QUERIES=[Path to the EIQ file in the repository]
+	```		 
+
+1. Configure ```front_list.properties``` file. An example setup can be found [here](https://github.com/FTSRG/mondo-collab-framework/blob/master/scripts/mondo-server-utils/svn/front_list.properties)
+
+	```FRONT_REPOS_NAME_WITH_ROLE="[front repo name]:[role who can access it] [another repo name]:[another role] ..."```
+	
+1. Create the repositories
+
+	```.\create-repositories.sh config.properties front_list.properties```
+	
+	This will create all the repositories and copy the hook scripts into the repositories.
+
+ 1. Your server is ready
+ 
+ > Additional scripts
+ 
 
 ##### Windows
 
