@@ -1,78 +1,38 @@
-# MONDO Online Collaboration Framework
+# MONDO Collaboration Framework
 
-# Installation and setup guide
+## General architecture for collaborative modelling
 
-## Install Java
+Our architecture (illustrated below) assumes that different stakeholders may collaborate with potentially conflicting business interests, therefore protecting their intellectual properties is a critical challenge.
 
-Download and install the latest version of **Java Runtime Environment** and **Java Development Kit** from http://www.oracle.com/technetwork/java/javase/downloads/index.html
+![Collaboration Scenario](https://raw.githubusercontent.com/wiki/FTSRG/mondo-collab-framework/figures/general.png)
 
-## Download Eclipse IDEs
+Our architecture uses global access control policies, which are uniformly enforced for both online and offline collaborative scenarios. Since the models can be stored over heterogeneous storages
+for these scenarios (e.g. graph databases, triple stores, version control systems), global access control policies cannot directly rely upon those of these underlying storages. For instance, if a model
+fragment is persisted as a file maintained by a version control system, then we are unable to provide fine-grained access control over the individual model elements stored in the file. Model-level
+attribute-based access control is envisaged for that purpose, which provides rule-driven, fine grained
+tuning of permissions.
 
-Download and extract **Eclipse IDE for Java EE Developers** from https://eclipse.org/downloads/packages/release/Luna/SR2 and **Eclipse Modeling Tools** from https://eclipse.org/downloads/ 
+A secure collaborative modeling framework provides customized secure views for different collaborators, which manage read and write access to model elements. Secure views can grant or deny access
+to individual objects, links and attributes in accordance with the global access control policy and regardless of the device used for collaboration (desktop computer, tablet, etc). Furthermore, all caches will sufficiently be emptied after collaborative session expire. As a result, intellectual properties of
+different parties can be respected in collaborative sessions.
 
-## Setting up the Model Handler application
+## Architecture of MONDO Offline Collaboration Framework
 
-The following steps require the downloaded Eclipse Modeling Tools IDE and projects from the _mondo-collab-framework_ and _mondo-collab-internal_ repositories.
+The architecture of MONDO Collaboration Framework in the view of Security Access is depicted below. This represents a client-server structure: underlying version control system (VCS), such
+as SVN or Git, stores the models in a serialized form. VCSs can provide high-level access control
+policies to files, repositories, branches, etc. (VCS ACL). These policies are reused in the MONDO
+Collaboration Server. Moreover, the high-level policies are extended with model-level attribute-based
+access control (ABAC) which are stored in another version control system (MONDO Access Control
+Storage). Main concept of ABAC is that a set of access control rules are used to permit/deny for a
+certain model element read/write operation for a specific user/role.
 
-### Step 1 - Start Eclipse
+For offline collaboration, an Eclipse based Modeling Tool is required which uses the models stored
+in its workspace locally. MONDO Collaboration Client establishes the connection to the Server and
+provides the collaboration specific functions for models including the DSE Merge model merging
+problem.
 
-Start Eclipse, setup a workspace.
-
-### Step 2 - Project imports
-
-Import the following projects:
-- **es.ikerlan.wt.emf.model**: metamodel and the genmodel
-- **org.mondo.collaboration.online.emfhandler.rest**: the OSGi framework, implementing an SVN client to retrieve models for users from a preconfigured SVN repository REST interface that parses and provides the initial models for the sessions in JSON format
-
-### Step 3 - Generate metamodel code
-
-Open **es.ikerlan.wt.emf.model/model/WTSpec4M40_benchmark.genmodel** in Eclipse then right click on the root of the appearing tree model and select **Generate Model Code**.
-
-### Step 4 - Target platform
-
-Open **online.target** in the project root of **org.mondo.collaboration.online.emfhandler.rest** with the **Target editor** of Eclipse. (right click, Open With) and click on **Set as Target Platform** in the upper right corner of the Target Editor.
-
-### Step 5 - Setup model folders
-
-Open org.mondo.collaboration.online.emfhandler.rest/modelspath.properties with text editor and set the following properties:
-- _temporary_folder_path_: the path of the folder that will be used by the framework to store temporary json files
-- _repository_url_: URL of the repository that will be used to retrieve the models for the corresponding user (http://localhost/svn/testrepo/ for instance)
-- _working_copy_path_: this will be used to save the SVN working copies for each user in their own folder under the working copy path
-
-### Step 6 - Run
-
-Right click on the **org.mondo.collaboration.online.emfhandler.rest** project and select **Run As/Run Configurations...**. In the popup window select **OSGi Framework/OnlineCollab** then click **Run**.
-
-## Setting up the Online Collaboration Tool
-
-The following steps require the downloaded Eclipse IDE for Java EE Developers and projects from the mondo-collab-framework repository.
-
-### Step 1 - Start Eclipse, install Vaadin plugin
-
-Start Eclipse, setup a workspace. Install the **Vaadin ** plugin via **Help/Eclipse Marketplace...**. (In the search tab type "Vaadin" in the _Find_ field, hit enter and install the first result.)
-
-### Step 2 - Project imports
-
-Import the following projects:
-- **org.mondo.collaboration.online.server**: the manager server of the modeling sessions, storing the current state of the models and implementing the communication between the instances of the client application
-- **MondoOnlineCollaborationClient**: a Vaadin client application implementing the web-based interface session handler and modeling interface
-
-### Step 3 - Setup Glassfish
-
-Download and extract the **Java EE 7 Full Platform** Glassfish 4.1 as a zip archive from https://glassfish.java.net/download.html
-
-Download the Glassfish Tools plugin via **Help/Eclipse Marketplace...**. (In the search tab type "Glassfish" in the _Find_ field, hit enter and install the first result.)
-
-In Eclipse go to **Window/Preferences** and select **Server/Runtime Environment**. Click the _Add_ button and select **GlassFish/Glassfish 4** then click next. Select the server root (e.g.: D:/Program Files/glassfish_4.1/glassfish4/glassfish) and set the Java Development Kit (in case only a JRE is shown in the dropdown select click _Manage Eclipse Java Runtimes_ right to the dropdown, and setup the JDK by clicking _Add _ -> _Standard VM_ -> and set the _JRE Home_ to point to the root of the installed JDK e.g.: C:\Program Files\Java\jdk1.8.0_45). Click finish.
-
-### Step 4 - Create a Glassfish server
-
-Open the **Servers** view using **Window/Show View/Servers**. Right click in the plain area of this view and select **New/Server**. Select **GlassFish 4** click _Next_ then _Finish_.
-
-### Step 5 - Run applications
-
-Start **org.mondo.collaboration.online.server** by right clicking on the project and selecting **Run As/Run On Server** and clicking _Finish_.
-
-Wait for the Server to start up and the application to be deployed then start **MondoOnlineCollaborationClient** the same way.
-
-Once MondoOnlineCollaborationClient is deployed as well the application can be accessed via the http://localhost:8080/MondoOnlineCollaborationClient/#!Login URL using a web-browser. 
+## Documentation of MONDO Offline Collaboration Framework
+1. [DSE Merge](https://github.com/FTSRG/mondo-collab-mergespaceexploration/wiki)
+1. [Setting up the environment](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---Server-side)
+1. [Description of LENS](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---Lens)
+1. [Access Control Language](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---AC Language)
