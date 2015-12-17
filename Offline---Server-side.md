@@ -122,9 +122,9 @@ In this section, we introduce how to set up the environment on server-side to be
 	
 	This will create all the repositories and copy the hook scripts into the repositories.
 
- 1. Your server is ready
+1. Your server is ready
  
- > Additional scripts
+> Additional scripts
  
 
 ##### Windows
