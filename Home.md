@@ -18,13 +18,16 @@ different parties can be respected in collaborative sessions.
 
 ## Architecture of MONDO Offline Collaboration Framework
 
-The architecture of MONDO Collaboration Framework in the view of Security Access is depicted below. This represents a client-server structure: underlying version control system (VCS), such
+The architecture of MONDO Collaboration Framework in the view of Security Access is depicted below. 
+This represents a client-server structure: underlying version control system (VCS), such
 as SVN or Git, stores the models in a serialized form. VCSs can provide high-level access control
 policies to files, repositories, branches, etc. (VCS ACL). These policies are reused in the MONDO
 Collaboration Server. Moreover, the high-level policies are extended with model-level attribute-based
 access control (ABAC) which are stored in another version control system (MONDO Access Control
 Storage). Main concept of ABAC is that a set of access control rules are used to permit/deny for a
 certain model element read/write operation for a specific user/role.
+
+![Architecture](https://raw.githubusercontent.com/wiki/FTSRG/mondo-collab-framework/figures/overview.png)
 
 For offline collaboration, an Eclipse based Modeling Tool is required which uses the models stored
 in its workspace locally. MONDO Collaboration Client establishes the connection to the Server and
@@ -33,6 +36,7 @@ problem.
 
 ## Documentation of MONDO Offline Collaboration Framework
 1. [DSE Merge](https://github.com/FTSRG/mondo-collab-mergespaceexploration/wiki)
+1. [Workspace Tracker](https://github.com/FTSRG/mondo-collab-mergespaceexploration/wiki/Workspace-Tracker)
 1. [Setting up the environment](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---Server-side)
 1. [Description of LENS](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---Lens)
 1. [Access Control Language](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---AC Language)
