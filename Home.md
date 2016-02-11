@@ -37,6 +37,7 @@ problem.
 ## Documentation of MONDO Offline Collaboration Framework
 1. [DSE Merge](https://github.com/FTSRG/mondo-collab-mergespaceexploration/wiki)
 1. [Workspace Tracker](https://github.com/FTSRG/mondo-collab-mergespaceexploration/wiki/Workspace-Tracker)
-1. [Setting up the environment](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---Server-side)
+1. [Setting up the environment - Offline](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---Server-side)
+1. [Setting up the development environment - Online](https://github.com/FTSRG/mondo-collab-framework/wiki/Online---Client-side)
 1. [Description of LENS](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---Lens)
 1. [Access Control Language](https://github.com/FTSRG/mondo-collab-framework/wiki/Offline---AC Language)
